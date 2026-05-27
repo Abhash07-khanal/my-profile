@@ -1,0 +1,72 @@
+body {
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* The white card in the center */
+.card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Profile photo — make it round */
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+
+/* Your name */
+h1 {
+  font-size: 24px;
+  margin: 0 0 4px;
+  color: #1a1a1a;
+}
+
+/* Tagline */
+.tagline {
+  color: #888;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+/* Bio text */
+.bio {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+/* Container for all buttons */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Base button style */
+.btn {
+  display: block;
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Individual button colors */
+.twitter   { background-color: #000000; }
+.instagram { background: linear-gradient(to right, #833ab4, #fd1d1d, #fcb045); }
+.github    { background-color: #24292e; }
+.linkedin  { background-color: #0077b5; }
